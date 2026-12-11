@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>5대 산업 주간 브리핑</title>
+<!--
+  양식 고정 영역: <style> 안의 내용은 수정하지 않는다.
+  본문은 BODY START ~ BODY END 사이만 바꾼다. 아래 예시 마크업의 class 이름을 그대로 쓴다.
+-->
+<style>
+  @page { size: A4; margin: 15mm 15mm 16mm 15mm; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body {
+    font-family: "Noto Sans CJK KR", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    font-size: 11pt; line-height: 1.55; color: #1f2933; margin: 0;
+  }
+  /* 머리 */
+  .masthead { border-bottom: 2.5pt solid #1d3557; padding-bottom: 6pt; margin-bottom: 10pt; }
+  .masthead h1 { font-size: 19pt; margin: 0; color: #1d3557; letter-spacing: -0.3pt; }
+  .masthead .meta { font-size: 9pt; color: #52606d; margin-top: 3pt; }
+  .masthead .note { font-size: 9pt; color: #9a3412; margin-top: 2pt; }
+
+  /* 섹션 */
+  section { margin-top: 12pt; }
+  h2 {
+    font-size: 13.5pt; color: #1d3557; margin: 0 0 6pt 0; padding: 3pt 0 3pt 8pt;
+    border-left: 4pt solid #1d3557; background: #eef2f7;
+    break-after: avoid; page-break-after: avoid;
+  }
+  h3 {
+    font-size: 11.5pt; margin: 0 0 3pt 0; color: #102a43;
+    break-after: avoid; page-break-after: avoid;
+  }
+
+  /* Top 3 */
+  .top3 { background: #f7f9fc; border: 0.75pt solid #c9d3e0; border-radius: 4pt; padding: 8pt 10pt; }
+  .top3 ol { margin: 0; padding-left: 16pt; }
+  .top3 li { margin: 3pt 0; }
+  .top3 .ref { color: #52606d; font-size: 9.5pt; }
+
+  /* 기사 */
+  .article { margin: 0 0 9pt 0; padding-bottom: 7pt; border-bottom: 0.5pt solid #d9e2ec;
+             break-inside: avoid; page-break-inside: avoid; }
+  .article:last-child { border-bottom: none; }
+  .src { font-size: 9pt; color: #52606d; margin-bottom: 2pt; }
+  .src a { color: #2b6cb0; text-decoration: none; word-break: break-all; }
+  .summary { margin: 2pt 0; }
+  .meaning { margin: 3pt 0 0 0; padding: 3pt 7pt; background: #fffbea; border-left: 2.5pt solid #d69e2e; }
+  .meaning b { color: #744210; }
+  .none { color: #7b8794; font-style: italic; }
+
+  /* 영향 표시 */
+  .up   { color: #2f855a; }
+  .down { color: #c53030; }
+  .neu  { color: #718096; }
+
+  /* 표 */
+  table { width: 100%; border-collapse: collapse; font-size: 10pt; break-inside: auto; }
+  th, td { border: 0.5pt solid #c9d3e0; padding: 4pt 5pt; vertical-align: top; text-align: left; }
+  th { background: #1d3557; color: #fff; font-weight: 600; }
+  tr { break-inside: avoid; page-break-inside: avoid; }
+  td.c { text-align: center; white-space: nowrap; }
+
+  ul.watch { margin: 0; padding-left: 16pt; }
+  ul.watch li { margin: 2pt 0; }
+
+  .footer { margin-top: 14pt; font-size: 8.5pt; color: #7b8794; border-top: 0.5pt solid #d9e2ec; padding-top: 4pt; }
+</style>
+</head>
+<body>
+
+<div class="masthead">
+  <h1>5대 산업 주간 브리핑</h1>
+  <div class="meta">기간: {{PERIOD}} &nbsp;|&nbsp; 범위: {{SCOPE}} &nbsp;|&nbsp; 작성일: {{DATE}} &nbsp;|&nbsp; 서도비엔아이(주) 해외영업파트</div>
+  <!-- 범위를 넓혔을 때만 사용: <div class="note">범위 확장: ○○ 산업 추가</div> -->
+</div>
+
+<!-- BODY START -->
+
+<section>
+  <h2>이번 주 Top 3</h2>
+  <div class="top3">
+    <ol>
+      <li><span class="up">▲</span> <b>헤드라인 한 줄</b> — 왜 중요한가 한 문장 <span class="ref">(→ 식품소재)</span></li>
+      <li><span class="down">▼</span> <b>헤드라인 한 줄</b> — 왜 중요한가 한 문장 <span class="ref">(→ 식품)</span></li>
+      <li><span class="neu">●</span> <b>헤드라인 한 줄</b> — 왜 중요한가 한 문장 <span class="ref">(→ 펫푸드소재)</span></li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <h2>1. 식품</h2>
+  <div class="article">
+    <h3><span class="up">▲</span> 기사 제목(국문)</h3>
+    <div class="src">매체명 · YYYY-MM-DD · <a href="https://example.com">원문 링크</a></div>
+    <p class="summary">요약 3문장 이하.</p>
+    <p class="meaning"><b>우리에게 주는 의미</b> · 고객·국가·응용분야를 짚는 1~2문장.</p>
+  </div>
+</section>
+
+<section>
+  <h2>2. 식품소재</h2>
+  <p class="none">특이사항 없음</p>
+</section>
+
+<!-- 3. 화장품 / 4. 화장품소재 / 5. 펫푸드소재 섹션도 같은 형식 -->
+
+<section>
+  <h2>액션 아이템</h2>
+  <table>
+    <thead><tr><th style="width:5%">#</th><th>할 일</th><th style="width:14%">담당</th><th style="width:13%">기한</th><th style="width:22%">근거 기사</th></tr></thead>
+    <tbody>
+      <tr><td class="c">1</td><td>할 일</td><td>해외영업</td><td class="c">MM-DD</td><td>식품 ▲ 기사 제목 요약</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section>
+  <h2>다음 주 모니터링 포인트</h2>
+  <ul class="watch">
+    <li>모니터링할 일정·결정·발표</li>
+  </ul>
+</section>
+
+<!-- BODY END -->
+
+<div class="footer">▲기회 &nbsp;▼위협 &nbsp;●중립 &nbsp;|&nbsp; 모든 기사는 원문 발행일·수치를 확인함. 내부 단가 등 기밀 정보는 포함하지 않음.</div>
+
+</body>
+</html>
